@@ -1,4 +1,54 @@
 <resources>
     <string name="app_name">ReCloth</string>
-    <string name="default_web_client_id">953701960757-prub7on0c4pn3no7jtcv98dsoq82202n.apps.googleusercontent.com</string>
+
+    <!-- Login -->
+    <string name="login_tagline">Give your old clothes a second life and earn Green Points for it.</string>
+    <string name="login_sign_in_google">Sign in with Google</string>
+    <string name="login_continue_as_guest">Continue as guest</string>
+    <string name="login_firebase_missing">Google sign-in isn\'t configured in this build. See the README to enable it.</string>
+    <string name="login_signing_in">Signing in…</string>
+    <string name="login_error_no_account">No Google account was found on this device. Add one in Settings and try again.</string>
+    <string name="login_error_network">Couldn\'t reach Google. Check your connection and try again.</string>
+    <string name="login_error_generic">Sign-in failed. Please try again.</string>
+
+    <!-- Home -->
+    <string name="home_welcome">Welcome to</string>
+    <string name="home_greeting">Hi, %1$s</string>
+    <string name="home_store_title">Redeem your Green Points</string>
+    <string name="home_store_subtitle">Pre-loved and sustainable picks, priced in points.</string>
+    <string name="home_empty">Nothing in %1$s right now.</string>
+    <string name="home_error">Couldn\'t load %1$s.</string>
+    <string name="home_retry">Retry</string>
+    <string name="home_recycle">Recycle</string>
+    <string name="home_account">Account</string>
+    <string name="home_sign_out">Sign out</string>
+    <string name="home_points">%1$s pts</string>
+
+    <!-- Categories -->
+    <string name="category_shirts">Shirts</string>
+    <string name="category_tshirts">T-shirts</string>
+    <string name="category_jackets">Jackets</string>
+    <string name="category_jeans">Jeans</string>
+    <string name="category_pants">Pants</string>
+    <string name="category_shoes">Shoes</string>
+    <string name="category_sarees">Sarees</string>
+    <string name="category_salwaar">Salwaar</string>
+
+    <!-- Recycle -->
+    <string name="recycle_title">Recycle with ReCloth</string>
+    <string name="navigate_back">Back</string>
+    <string name="recycle_what_title">What is ReCloth?</string>
+    <string name="recycle_what_body">ReCloth is a sustainable fashion and recycling app that helps you responsibly recycle or donate clothes you no longer wear. We want eco-conscious living to be easy, accessible and rewarding.</string>
+    <string name="recycle_why_title">Why it matters</string>
+    <string name="recycle_why_body">Millions of tons of clothing end up in landfill every year, and most of it could be reused, repurposed or recycled. ReCloth helps you act, for your closet and for the planet.</string>
+    <string name="recycle_how_title">How it works</string>
+    <string name="recycle_how_body">• Pick the clothes you want to recycle or donate\n• Find a drop-off point near you\n• Track your recycling history and impact\n\nWe work with recycling agencies and NGOs so your clothes are handled responsibly.</string>
+    <string name="recycle_points_title">Earn and redeem points</string>
+    <string name="recycle_points_body">Every time you recycle with ReCloth you earn Green Points, based on the quantity and condition of your items. Spend them in the in-app store on sustainable brands, upcycled fashion and eco-friendly rewards.</string>
+    <string name="recycle_join_title">Join the movement</string>
+    <string name="recycle_join_body">Whether you\'re clearing out your wardrobe or shopping sustainably, you\'re helping build a circular fashion future.</string>
+    <string name="recycle_find_dropoff">Find drop-off points near me</string>
+    <string name="recycle_location_rationale">We use your approximate location only to centre the map on drop-off points near you. You can still search without it.</string>
+    <string name="recycle_search_query">clothing donation recycling</string>
+    <string name="recycle_no_maps">No maps app or browser is available to show drop-off points.</string>
 </resources>
