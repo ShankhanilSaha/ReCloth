@@ -13,3 +13,6 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Per-developer Firebase config (see README)
+app/google-services.json
